@@ -1,0 +1,2626 @@
+{
+  "categories": [
+    {
+      "id": "28",
+      "name": "Botellas & Copas",
+      "parent_id": "7",
+      "position": 700000,
+      "products": [
+        {
+          "id": "118",
+          "name": "Riccadonna Chardonnay (Botella)",
+          "description": "Piamonte, Italia • Espumante 750 cc.",
+          "price": 24900,
+          "favourite": false,
+          "position": 1300000
+        },
+        {
+          "id": "119",
+          "name": "Riccadonna Ruby (Botella)",
+          "description": "Piamonte, Italia • Espumante 750 cc.",
+          "price": 24900,
+          "favourite": false,
+          "position": 3000000
+        },
+        {
+          "id": "120",
+          "name": "Riccadonna Asti (Botella)",
+          "description": "Piamonte, Italia • Espumante 750 cc.",
+          "price": 24900,
+          "favourite": false,
+          "position": 4500000
+        },
+        {
+          "id": "121",
+          "name": "Riccadonna Moscato Rosé (Botella)",
+          "description": "Piamonte, Italia • Espumante 750 cc.",
+          "price": 24900,
+          "favourite": false,
+          "position": 5800000
+        },
+        {
+          "id": "122",
+          "name": "Riccadonna Prosecco (Botella)",
+          "description": "Piamonte, Italia • Espumante 750 cc.",
+          "price": 24900,
+          "favourite": false,
+          "position": 7100000
+        },
+        {
+          "id": "123",
+          "name": "Undurraga Brut (Botella)",
+          "description": "Valle de Leyda • Espumante 750 cc.",
+          "price": 19900,
+          "favourite": false,
+          "position": 8400000
+        },
+        {
+          "id": "124",
+          "name": "Copa Espumante de la Casa",
+          "description": "Servicio por copa.",
+          "price": 4490,
+          "favourite": false,
+          "position": 8800000
+        },
+        {
+          "id": "125",
+          "name": "Copa Vino Tinto",
+          "description": "Servicio por copa.",
+          "price": 4490,
+          "favourite": false,
+          "position": 9500000
+        },
+        {
+          "id": "126",
+          "name": "Copa Vino Blanco",
+          "description": "Servicio por copa.",
+          "price": 4490,
+          "favourite": false,
+          "position": 10400000
+        },
+        {
+          "id": "127",
+          "name": "Tololo Rosé (Botella)",
+          "description": "Vino Rosé 750 cc.",
+          "price": 17900,
+          "favourite": false,
+          "position": 11600000
+        },
+        {
+          "id": "128",
+          "name": "Castillo de Molina Carménère Gran Reserva (Botella)",
+          "description": "Vino Tinto Gran Reserva 750 cc.",
+          "price": 23000,
+          "favourite": false,
+          "position": 11800000
+        },
+        {
+          "id": "129",
+          "name": "Castillo de Molina Sauvignon Blanc Reserva (Botella)",
+          "description": "Vino Blanco Reserva 750 cc.",
+          "price": 19000,
+          "favourite": false,
+          "position": 12400000
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "name": "Botellas Pisco",
+      "parent_id": "12",
+      "position": 900000,
+      "products": [
+        {
+          "id": "219",
+          "name": "B. Alto Doble Destilado 40°",
+          "description": "Servicio de botella en mesa.",
+          "price": 62000,
+          "favourite": false,
+          "position": 200000
+        },
+        {
+          "id": "220",
+          "name": "B. Tololo Blue",
+          "description": "Servicio de botella en mesa.",
+          "price": 88900,
+          "favourite": false,
+          "position": 1900000
+        },
+        {
+          "id": "221",
+          "name": "Black Heron (Botella)",
+          "description": "Servicio de botella en mesa.",
+          "price": 88900,
+          "favourite": false,
+          "position": 3400000
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "name": "Clásicos de Siempre",
+      "parent_id": "5",
+      "position": 1100000,
+      "products": [
+        {
+          "id": "46",
+          "name": "Apple Mule",
+          "description": "Vodka/destilado manzana, limón y ginger beer.",
+          "price": 7990,
+          "favourite": false,
+          "position": 24600000
+        },
+        {
+          "id": "47",
+          "name": "Bramble",
+          "description": "Gin, limón, jarabe simple y licor de mora.",
+          "price": 7990,
+          "favourite": false,
+          "position": 24900000
+        },
+        {
+          "id": "48",
+          "name": "Caipirinha",
+          "description": "Cachaça, limón de pica machacado y azúcar.",
+          "price": 6900,
+          "favourite": false,
+          "position": 25200000
+        },
+        {
+          "id": "49",
+          "name": "Caipiroska",
+          "description": "Vodka, limón de pica machacado y azúcar.",
+          "price": 6900,
+          "favourite": false,
+          "position": 25400000
+        },
+        {
+          "id": "50",
+          "name": "Cosmopolitan",
+          "description": "Vodka citron, triple sec, jugo de arándanos y limón.",
+          "price": 6900,
+          "favourite": false,
+          "position": 25700000
+        },
+        {
+          "id": "51",
+          "name": "Espresso Martini",
+          "description": "Vodka, licor de café y café espresso recién extraído.",
+          "price": 6990,
+          "favourite": false,
+          "position": 26000000
+        },
+        {
+          "id": "52",
+          "name": "London Mule",
+          "description": "Gin, limón fresco y ginger beer.",
+          "price": 7900,
+          "favourite": false,
+          "position": 26400000
+        },
+        {
+          "id": "53",
+          "name": "Manhattan",
+          "description": "Whisky rye/bourbon, vermouth rosso y bitter Angostura.",
+          "price": 7490,
+          "favourite": false,
+          "position": 26700000
+        },
+        {
+          "id": "54",
+          "name": "Martini Dry",
+          "description": "Gin y vermouth dry con aceituna o twist de limón.",
+          "price": 7490,
+          "favourite": false,
+          "position": 26900000
+        },
+        {
+          "id": "55",
+          "name": "Mint Julep",
+          "description": "Bourbon, menta fresca y azúcar.",
+          "price": 7490,
+          "favourite": false,
+          "position": 27300000
+        },
+        {
+          "id": "56",
+          "name": "Moscow Mule",
+          "description": "Vodka, limón fresco y ginger beer.",
+          "price": 7990,
+          "favourite": false,
+          "position": 27600000
+        },
+        {
+          "id": "57",
+          "name": "Negroni",
+          "description": "Gin, Campari y vermouth rosso.",
+          "price": 7490,
+          "favourite": false,
+          "position": 27900000
+        },
+        {
+          "id": "58",
+          "name": "Negroni Premium (Waqar, Campari, Vermú Casa)",
+          "description": "Pisco Waqar, Campari y vermú artesanal de la casa.",
+          "price": 10990,
+          "favourite": false,
+          "position": 28200000
+        },
+        {
+          "id": "59",
+          "name": "Old Fashioned",
+          "description": "Bourbon, azúcar, bitter Angostura y piel de naranja.",
+          "price": 7490,
+          "favourite": false,
+          "position": 28500000
+        },
+        {
+          "id": "60",
+          "name": "Pichuncho",
+          "description": "Clásico chileno: pisco y vermouth rosso.",
+          "price": 6490,
+          "favourite": false,
+          "position": 28800000
+        },
+        {
+          "id": "61",
+          "name": "Piña Colada (800 cc)",
+          "description": "Formato 800 cc con ron, crema de coco y jugo de piña.",
+          "price": 9900,
+          "favourite": false,
+          "position": 29100000
+        },
+        {
+          "id": "62",
+          "name": "Rusty Nail (Clavo Oxidado)",
+          "description": "Whisky escocés y Drambuie.",
+          "price": 8490,
+          "favourite": false,
+          "position": 29500000
+        },
+        {
+          "id": "63",
+          "name": "Ruso Blanco",
+          "description": "Vodka, licor de café y crema de leche.",
+          "price": 7900,
+          "favourite": false,
+          "position": 29800000
+        },
+        {
+          "id": "64",
+          "name": "Ruso Negro",
+          "description": "Vodka y licor de café.",
+          "price": 7900,
+          "favourite": false,
+          "position": 30000000
+        },
+        {
+          "id": "65",
+          "name": "Sangría",
+          "description": "Vino tinto, macerado de frutas frescas y toque cítrico.",
+          "price": 6990,
+          "favourite": false,
+          "position": 30200000
+        },
+        {
+          "id": "66",
+          "name": "The Godfather",
+          "description": "Whisky escocés y Amaretto Disaronno.",
+          "price": 7900,
+          "favourite": false,
+          "position": 30400000
+        },
+        {
+          "id": "67",
+          "name": "Tom Collins",
+          "description": "Gin, jugo de limón, jarabe simple y soda.",
+          "price": 6900,
+          "favourite": false,
+          "position": 30600000
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Coctelería con Tequila",
+      "parent_id": "5",
+      "position": 1900000,
+      "products": [
+        {
+          "id": "42",
+          "name": "Margarita",
+          "description": "Tequila Olmeca Silver, triple sec y jugo de limón.",
+          "price": 6900,
+          "favourite": false,
+          "position": 23500000
+        },
+        {
+          "id": "43",
+          "name": "Tequila Blue",
+          "description": "Tequila, Blue Curaçao y mix cítrico.",
+          "price": 6900,
+          "favourite": false,
+          "position": 23800000
+        },
+        {
+          "id": "44",
+          "name": "Paloma",
+          "description": "Tequila, pomelo, limón y borde de sal.",
+          "price": 6900,
+          "favourite": false,
+          "position": 24100000
+        },
+        {
+          "id": "45",
+          "name": "Margarita Premium (Don Julio, Cointreau)",
+          "description": "Tequila Don Julio Silver, Cointreau y limón fresco.",
+          "price": 11900,
+          "favourite": false,
+          "position": 24300000
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Coctelería de Autor",
+      "parent_id": "5",
+      "position": 2000000,
+      "products": [
+        {
+          "id": "324",
+          "name": "Sandrina",
+          "description": "Tequila Olmeca Silver, triple sec, mix cítrico, jugo de sandía y tajín.",
+          "price": 8900,
+          "favourite": false,
+          "position": 14
+        },
+        {
+          "id": "325",
+          "name": "Punch 2039",
+          "description": "Licor de durazno, Tololo Rosé, cordial de durazno, vermut bianco y top de soda.",
+          "price": 9200,
+          "favourite": false,
+          "position": 15
+        },
+        {
+          "id": "326",
+          "name": "IPA que venimos??",
+          "description": "Jack Daniel's Nº7, cordial de pomelo, jugo de limón y top de cerveza IPA Lisambarth.",
+          "price": 9500,
+          "favourite": false,
+          "position": 16
+        },
+        {
+          "id": "327",
+          "name": "Cisternas Tiki",
+          "description": "Ron especial, Malibú, jugo de piña, jugo de papaya, horchata, Falernum y jugo de limón.",
+          "price": 9900,
+          "favourite": false,
+          "position": 17
+        },
+        {
+          "id": "328",
+          "name": "Melvin crema",
+          "description": "Chardonnay, melón, syrup y limón clarificado, coronado con espuma de melón.",
+          "price": 10900,
+          "favourite": false,
+          "position": 18
+        },
+        {
+          "id": "10",
+          "name": "Botanical Beer",
+          "description": "Gin Beefeater, limón, jarabe simple y final refrescante de Kunstmann Valdivia Pale Lager.",
+          "price": 8900,
+          "favourite": true,
+          "position": 400000
+        },
+        {
+          "id": "11",
+          "name": "Sunshine",
+          "description": "Ballantine's Sunshine, jugo de mango y limón fresco.",
+          "price": 8900,
+          "favourite": false,
+          "position": 3200000
+        },
+        {
+          "id": "12",
+          "name": "Wild",
+          "description": "Ballantine's Wild Berries, jarabe simple y toque de limón.",
+          "price": 8900,
+          "favourite": false,
+          "position": 4700000
+        },
+        {
+          "id": "13",
+          "name": "La Catrina",
+          "description": "Tequila Olmeca Silver, triple sec, mix cítrico, maracuyá y tajín.",
+          "price": 8900,
+          "favourite": false,
+          "position": 5200000
+        },
+        {
+          "id": "14",
+          "name": "La ROSAlía",
+          "description": "Beefeater Pink, jugo de limón fresco, 7Up Lemon Rose, borde de sal, menta fresca y moras.",
+          "price": 9200,
+          "favourite": true,
+          "position": 6700000
+        },
+        {
+          "id": "15",
+          "name": "Barbie Collins",
+          "description": "Beefeater Pink, limón, jarabe simple, agua con gas y Chambord.",
+          "price": 9200,
+          "favourite": false,
+          "position": 7500000
+        },
+        {
+          "id": "16",
+          "name": "Papayero",
+          "description": "Pisco Norterra macerado en pomelo, papayas, maracuyá, triple sec y tónica.",
+          "price": 9200,
+          "favourite": true,
+          "position": 9200000
+        },
+        {
+          "id": "17",
+          "name": "La Tina Turner",
+          "description": "Vodka raspberry, syrup de cardamomo, limón y curaçao.",
+          "price": 9500,
+          "favourite": false,
+          "position": 9900000
+        },
+        {
+          "id": "18",
+          "name": "Sparkling Jack",
+          "description": "Jack Daniel's N°7, Licor 43, maracuyá, espumante brut y bitter artesanal.",
+          "price": 9500,
+          "favourite": false,
+          "position": 10900000
+        },
+        {
+          "id": "19",
+          "name": "Yellow Submarine",
+          "description": "Pisco Norterra, Malibú, syrup, mix tropical (maracuyá, piña, menta) y té mango-frutilla.",
+          "price": 9500,
+          "favourite": false,
+          "position": 11700000
+        },
+        {
+          "id": "20",
+          "name": "Cisternas Spritz",
+          "description": "Vodka Absolut pera, flor de saúco, limón, Fentimans Rose Lemonade y láminas de manzana.",
+          "price": 9500,
+          "favourite": false,
+          "position": 11900000
+        },
+        {
+          "id": "21",
+          "name": "Deshuesado (700 cc)",
+          "description": "Formato 700 cc. Pisco Mistral Nobel, jarabe simple, limón, jugo de huesillo y maracuyá.",
+          "price": 10900,
+          "favourite": false,
+          "position": 12500000
+        },
+        {
+          "id": "22",
+          "name": "Brancacola (800 cc)",
+          "description": "Vaso Ferchetto 800 cc con Fernet Branca (clásico o menta) + Coca-Cola.",
+          "price": 11900,
+          "favourite": false,
+          "position": 13000000
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "name": "Combos Barra + Cocina",
+      "parent_id": "19",
+      "position": 2100000,
+      "products": [
+        {
+          "id": "264",
+          "name": "[JUE] Combo 2 Sours/Piscolas + Picoteo",
+          "description": "Promoción Jueves (After Office). 2 cócteles + Banderillas Coreanas o Jalapeño Snack Bites.",
+          "price": 16900,
+          "favourite": false,
+          "position": 13200000
+        },
+        {
+          "id": "268",
+          "name": "[VIE 19-23h] 3 Schop Heineken + Pizza",
+          "description": "Promoción Viernes (Sociales) exclusiva de 19:00 a 23:00 h. Elige entre las 5 pizzas de masa cervecera.",
+          "price": 24900,
+          "favourite": false,
+          "position": 16000000
+        },
+        {
+          "id": "271",
+          "name": "[SÁB 19:30-23:30] Lomo/Mar-Tierra + 2 Copas",
+          "description": "Promoción Sábado (Autor) exclusiva de 19:30 a 23:30 h. Lomo Liso 350g o Mar y Tierra + 2 copas vino o espumante.",
+          "price": 24900,
+          "favourite": false,
+          "position": 17700000
+        },
+        {
+          "id": "272",
+          "name": "[SÁB 19:30-23:30] Pizza + 2 Spritz",
+          "description": "Promoción Sábado (Autor) exclusiva de 19:30 a 23:30 h.",
+          "price": 23900,
+          "favourite": false,
+          "position": 18400000
+        },
+        {
+          "id": "273",
+          "name": "[SÁB 19:30-23:30] Tabla Mar + Undurraga",
+          "description": "Promoción Sábado (Autor) exclusiva de 19:30 a 23:30 h. Tabla Ese Mar Que Tranquilo Te Baña + botella Undurraga Brut.",
+          "price": 44900,
+          "favourite": false,
+          "position": 19000000
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "name": "Dulce Final",
+      "parent_id": "18",
+      "position": 2300000,
+      "products": [
+        {
+          "id": "249",
+          "name": "Churros Playeros",
+          "description": "Churros artesanales fritos al minuto espolvoreados en azúcar con helado cremoso.",
+          "price": 6900,
+          "favourite": false,
+          "position": 700000
+        },
+        {
+          "id": "250",
+          "name": "Juguemos en el Bosque",
+          "description": "Base de cheesecake cremoso de frutos rojos y espejo de berries.",
+          "price": 6900,
+          "favourite": false,
+          "position": 2300000
+        },
+        {
+          "id": "251",
+          "name": "Crumble de Manzana Artesanal",
+          "description": "Manzanas horneadas con especias bajo costra crocante de mantequilla + quenelle de helado.",
+          "price": 7500,
+          "favourite": false,
+          "position": 3700000
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "name": "Entradas & Picoteos",
+      "parent_id": "13",
+      "position": 2400000,
+      "products": [
+        {
+          "id": "222",
+          "name": "Banderillas Coreanas",
+          "description": "Cinco brochetas de bambú de pollo frito crocante en salsa Yangnyeom tibia, mayo japonesa, sésamo y cebollín.",
+          "price": 10900,
+          "favourite": true,
+          "position": 300000
+        },
+        {
+          "id": "223",
+          "name": "Jalapeño Snack Bites (7 unid.)",
+          "description": "Veggie. Doble apanado panko relleno de queso crema, cheddar fundente y jalapeño encurtido, con alioli de la casa. Opción Vegetariana.",
+          "price": 10900,
+          "favourite": true,
+          "position": 2200000
+        },
+        {
+          "id": "224",
+          "name": "Edamames al Vapor",
+          "description": "Veggie. Vainas enteras salteadas en reducción cítrica de ponzu y glaseado teriyaki con sésamo bicolor. Opción Vegetariana.",
+          "price": 8900,
+          "favourite": false,
+          "position": 3800000
+        },
+        {
+          "id": "225",
+          "name": "Mariscos al Pil-Pil (Paila Hirviendo)",
+          "description": "Camarones, ostiones y champiñones en aceite de oliva, ajo laminado, vino blanco y merkén ahumado + tostaditas (Suave o Bien Power).",
+          "price": 17900,
+          "favourite": false,
+          "position": 5400000
+        },
+        {
+          "id": "226",
+          "name": "The Mango Is The Mambo!",
+          "description": "Tiradito de salmón ahumado con mango maduro, frutillas frescas y aceto de mango.",
+          "price": 14900,
+          "favourite": false,
+          "position": 7300000
+        },
+        {
+          "id": "227",
+          "name": "Carpaccio de Salmón",
+          "description": "Láminas finas de salmón ahumado en frío, alcaparras enteras y lascas de parmesano maduro.",
+          "price": 17900,
+          "favourite": false,
+          "position": 7800000
+        },
+        {
+          "id": "228",
+          "name": "Crudito de Res",
+          "description": "Filete de vacuno picado a cuchillo, cebolla morada, pepinillos, alcaparras, ají verde confitado, mayo ahumada y caviar de mostaza.",
+          "price": 14900,
+          "favourite": false,
+          "position": 8900000
+        },
+        {
+          "id": "229",
+          "name": "Crispy Rice",
+          "description": "Tres bloques de arroz de sushi fritos en panko y tempura con palta, tartar de atún rojo, mayo Kewpie y sriracha.",
+          "price": 13900,
+          "favourite": false,
+          "position": 9600000
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "name": "Gins & Gin Tonics",
+      "parent_id": "8",
+      "position": 2500000,
+      "products": [
+        {
+          "id": "130",
+          "name": "Tropical Gin",
+          "description": "Gin + Red Bull Yellow + zeste de naranja.",
+          "price": 8490,
+          "favourite": false,
+          "position": 1600000
+        },
+        {
+          "id": "131",
+          "name": "Blue Gin",
+          "description": "Gin Tanqueray London Dry + syrup de rosas + arándanos + Red Bull Blue + Flipy's.",
+          "price": 8490,
+          "favourite": false,
+          "position": 1800000
+        },
+        {
+          "id": "132",
+          "name": "Harry Style",
+          "description": "Gin Beefeater Pink + zumo de lima + frutillas + Red Bull Watermelon.",
+          "price": 8490,
+          "favourite": false,
+          "position": 4000000
+        },
+        {
+          "id": "133",
+          "name": "Caramba AXE",
+          "description": "Gin + Red Bull Dragon Fruit + jugo de naranja + jugo de limón + goma.",
+          "price": 8490,
+          "favourite": false,
+          "position": 5000000
+        },
+        {
+          "id": "134",
+          "name": "Gin 97cal (97 calorías)",
+          "description": "Gin + Red Bull Sugar Free + zeste y dash de limón.",
+          "price": 8490,
+          "favourite": false,
+          "position": 6600000
+        },
+        {
+          "id": "135",
+          "name": "Beefeater Pink (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 7600000
+        },
+        {
+          "id": "136",
+          "name": "Beefeater Classic (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6500,
+          "favourite": false,
+          "position": 8600000
+        },
+        {
+          "id": "137",
+          "name": "Beefeater 24 (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 10990,
+          "favourite": false,
+          "position": 9400000
+        },
+        {
+          "id": "138",
+          "name": "Bombay Sapphire (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 10300000
+        },
+        {
+          "id": "139",
+          "name": "Hendrick's Original (Escocia)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 10490,
+          "favourite": false,
+          "position": 11300000
+        },
+        {
+          "id": "140",
+          "name": "Kantal (Chile)",
+          "description": "Gin artesanal chileno. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 12300000
+        },
+        {
+          "id": "141",
+          "name": "Malfy Gin Rosa (Italia)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8900,
+          "favourite": false,
+          "position": 12800000
+        },
+        {
+          "id": "142",
+          "name": "Malfy Originale (Italia)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8900,
+          "favourite": false,
+          "position": 13400000
+        },
+        {
+          "id": "143",
+          "name": "Tanqueray (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7990,
+          "favourite": false,
+          "position": 14000000
+        },
+        {
+          "id": "144",
+          "name": "Tanqueray Ten (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 10990,
+          "favourite": false,
+          "position": 14600000
+        },
+        {
+          "id": "145",
+          "name": "The London N°1 (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 11900,
+          "favourite": false,
+          "position": 15200000
+        },
+        {
+          "id": "299",
+          "name": "Bulldog (Inglaterra)",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9990,
+          "favourite": false,
+          "position": 15500000
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "name": "La Línea de Combate",
+      "parent_id": "6",
+      "position": 2700000,
+      "products": [
+        {
+          "id": "298",
+          "name": "Los Dos Cortos de la Casa",
+          "description": "2 cortos de Pisco Mistral 35° o Alto 35° + 1 Red Bull + 1 gaseosa a elección.",
+          "price": 11900,
+          "favourite": false,
+          "position": 29700000
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "name": "Licores & Bajativos",
+      "parent_id": "8",
+      "position": 2800000,
+      "products": [
+        {
+          "id": "166",
+          "name": "Amaretto Disaronno",
+          "description": "Copa / Bajativo.",
+          "price": 7490,
+          "favourite": false,
+          "position": 24500000
+        },
+        {
+          "id": "167",
+          "name": "Amaretto Disaronno Velvet",
+          "description": "Copa / Bajativo.",
+          "price": 7490,
+          "favourite": false,
+          "position": 24800000
+        },
+        {
+          "id": "168",
+          "name": "Baileys",
+          "description": "Copa / Bajativo.",
+          "price": 5990,
+          "favourite": false,
+          "position": 25100000
+        },
+        {
+          "id": "169",
+          "name": "Campari (Soda o Naranja)",
+          "description": "Elegir mixer: Soda o Jugo de Naranja.",
+          "price": 6490,
+          "favourite": false,
+          "position": 25500000
+        },
+        {
+          "id": "170",
+          "name": "Drambuie",
+          "description": "Copa / Bajativo.",
+          "price": 6490,
+          "favourite": false,
+          "position": 25800000
+        },
+        {
+          "id": "171",
+          "name": "Fernet Branca",
+          "description": "Copa con bebida cola.",
+          "price": 5900,
+          "favourite": false,
+          "position": 26100000
+        },
+        {
+          "id": "172",
+          "name": "Jägermeister",
+          "description": "Shot helado / Copa.",
+          "price": 7000,
+          "favourite": false,
+          "position": 26300000
+        },
+        {
+          "id": "173",
+          "name": "Licor 43",
+          "description": "Copa / Bajativo.",
+          "price": 5490,
+          "favourite": false,
+          "position": 26600000
+        },
+        {
+          "id": "174",
+          "name": "Vermouth de la Casa y Soda",
+          "description": "Aperitivo de la casa con soda y cítrico.",
+          "price": 4990,
+          "favourite": false,
+          "position": 27100000
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "name": "Masa Cervecera Artesanal",
+      "parent_id": "15",
+      "position": 2900000,
+      "products": [
+        {
+          "id": "236",
+          "name": "Pizza The Chilean Way",
+          "description": "Masa cervecera, salsa de la casa, carne desmechada de vacuno, cebolla caramelizada, aceitunas negras, cherry asados y mozzarella.",
+          "price": 14500,
+          "favourite": true,
+          "position": 1100000
+        },
+        {
+          "id": "237",
+          "name": "Pizza Dolce Far Niente",
+          "description": "Masa cervecera, pomodoro, mozzarella, queso de cabra, cherry, jamón serrano, aceitunas sevillanas, rúcula y oliva.",
+          "price": 14500,
+          "favourite": false,
+          "position": 2800000
+        },
+        {
+          "id": "238",
+          "name": "Pizza La Paltona",
+          "description": "Masa cervecera, pomodoro, mozzarella, carne desmechada de vacuno y finas láminas de palta Hass fresca.",
+          "price": 14500,
+          "favourite": true,
+          "position": 4300000
+        },
+        {
+          "id": "239",
+          "name": "Pizza Capresse",
+          "description": "Veggie. Masa cervecera, mozzarella di búfala, pesto fresco de albahaca y tomates cherry seleccionados. Opción Vegetariana.",
+          "price": 14500,
+          "favourite": false,
+          "position": 5600000
+        },
+        {
+          "id": "240",
+          "name": "Pizza Nessun Dorma!",
+          "description": "Masa cervecera, pomodoro, mozzarella, jamón serrano crujiente, rúcula fresca, oliva extra virgen y pimienta negra.",
+          "price": 14500,
+          "favourite": false,
+          "position": 6900000
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "name": "Mocktails 0.0, Limonadas & Bebidas",
+      "parent_id": "10",
+      "position": 3000000,
+      "products": [
+        {
+          "id": "184",
+          "name": "Strawberry Fields (Mocktail 0.0)",
+          "description": "Syrup de frutillas, zumo de pomelo, albahaca fresca y soda burbujeante.",
+          "price": 6990,
+          "favourite": false,
+          "position": 1500000
+        },
+        {
+          "id": "185",
+          "name": "Cloudy 2039 (Mocktail 0.0)",
+          "description": "Jugo natural de piña, mezcla de zumos de limón, syrup de azúcar rubia y toque de soda.",
+          "price": 6990,
+          "favourite": false,
+          "position": 2000000
+        },
+        {
+          "id": "186",
+          "name": "Fresh & Free (Mocktail 0.0)",
+          "description": "Piña natural, jugo de papaya, oleo de cítricos y top de soda.",
+          "price": 6990,
+          "favourite": false,
+          "position": 3900000
+        },
+        {
+          "id": "187",
+          "name": "Tropical Thunder (Mocktail 0.0)",
+          "description": "Pulpa de mango y maracuyá, jugo de limón recién exprimido, menta fresca y Canada Dry Ginger Ale.",
+          "price": 6990,
+          "favourite": false,
+          "position": 6000000
+        },
+        {
+          "id": "188",
+          "name": "Summer Red (Mocktail 0.0)",
+          "description": "Mix de berries del bosque, jugo de limón fresco, hojas de menta y Canada Dry Ginger Ale.",
+          "price": 6990,
+          "favourite": false,
+          "position": 7200000
+        },
+        {
+          "id": "189",
+          "name": "Mojito Sin Alcohol Clásico",
+          "description": "Hierbabuena, limón de pica, azúcar y soda.",
+          "price": 6490,
+          "favourite": false,
+          "position": 8100000
+        },
+        {
+          "id": "190",
+          "name": "Mojito Sin Alcohol Sabores",
+          "description": "Elegir sabor frutal sin alcohol.",
+          "price": 6990,
+          "favourite": false,
+          "position": 9100000
+        },
+        {
+          "id": "191",
+          "name": "Gin Tonic 0.0 (Tanqueray 0.0)",
+          "description": "Tanqueray 0.0 y tónica.",
+          "price": 6990,
+          "favourite": false,
+          "position": 9800000
+        },
+        {
+          "id": "192",
+          "name": "Tropical Gin 0.0 (Tanqueray 0.0)",
+          "description": "Tanqueray 0.0, Red Bull Yellow y zeste de naranja.",
+          "price": 7490,
+          "favourite": false,
+          "position": 11000000
+        },
+        {
+          "id": "193",
+          "name": "Harry Style 0.0 (Tanqueray 0.0)",
+          "description": "Tanqueray 0.0, zumo de lima, frutillas y Red Bull Watermelon.",
+          "price": 7490,
+          "favourite": false,
+          "position": 11200000
+        },
+        {
+          "id": "194",
+          "name": "Gin 97 0.0 (Tanqueray 0.0)",
+          "description": "Tanqueray 0.0, Red Bull Sugar Free y limón.",
+          "price": 7490,
+          "favourite": false,
+          "position": 12100000
+        },
+        {
+          "id": "195",
+          "name": "Tom Collins 0.0 (Tanqueray 0.0)",
+          "description": "Tanqueray 0.0, limón, jarabe simple y soda.",
+          "price": 6500,
+          "favourite": false,
+          "position": 12900000
+        },
+        {
+          "id": "196",
+          "name": "London Mule 0.0 (Tanqueray 0.0)",
+          "description": "Tanqueray 0.0, limón fresco y ginger beer.",
+          "price": 7900,
+          "favourite": false,
+          "position": 13300000
+        },
+        {
+          "id": "197",
+          "name": "Ramazzotti Spritz 0.0",
+          "description": "Versión sin alcohol.",
+          "price": 6990,
+          "favourite": false,
+          "position": 13900000
+        },
+        {
+          "id": "198",
+          "name": "Aperol Spritz 0.0",
+          "description": "Versión sin alcohol.",
+          "price": 6990,
+          "favourite": false,
+          "position": 14200000
+        },
+        {
+          "id": "199",
+          "name": "Limonada Menta - Jengibre",
+          "description": "Limón recién exprimido, menta y jengibre.",
+          "price": 4400,
+          "favourite": false,
+          "position": 15000000
+        },
+        {
+          "id": "200",
+          "name": "Limonada Piña - Albahaca",
+          "description": "Limón, piña natural y albahaca fresca.",
+          "price": 4400,
+          "favourite": false,
+          "position": 15600000
+        },
+        {
+          "id": "201",
+          "name": "Red Bull Energy Drink",
+          "description": "Lata 250 cc.",
+          "price": 3000,
+          "favourite": true,
+          "position": 16300000
+        },
+        {
+          "id": "202",
+          "name": "Red Bull Sugar Free",
+          "description": "Lata 250 cc.",
+          "price": 3000,
+          "favourite": false,
+          "position": 17000000
+        },
+        {
+          "id": "203",
+          "name": "Red Bull Editions (Variedades)",
+          "description": "Yellow, Blue, Watermelon, Dragon Fruit según stock.",
+          "price": 3000,
+          "favourite": false,
+          "position": 17600000
+        },
+        {
+          "id": "204",
+          "name": "Espumante Sin Alcohol Copa",
+          "description": "Copa de espumante 0.0°.",
+          "price": 6990,
+          "favourite": false,
+          "position": 18000000
+        },
+        {
+          "id": "205",
+          "name": "Agua Mineral (Con o Sin Gas)",
+          "description": "Botella individual (seleccionar Con Gas o Sin Gas).",
+          "price": 2500,
+          "favourite": true,
+          "position": 18600000
+        },
+        {
+          "id": "206",
+          "name": "Pepsi",
+          "description": "Bebida individual.",
+          "price": 2500,
+          "favourite": false,
+          "position": 19400000
+        },
+        {
+          "id": "207",
+          "name": "Pepsi Zero",
+          "description": "Bebida individual.",
+          "price": 2500,
+          "favourite": false,
+          "position": 19900000
+        },
+        {
+          "id": "208",
+          "name": "Canada Dry Ginger Ale",
+          "description": "Bebida individual.",
+          "price": 2500,
+          "favourite": false,
+          "position": 20200000
+        },
+        {
+          "id": "209",
+          "name": "Canada Dry Ginger Ale Zero",
+          "description": "Bebida individual.",
+          "price": 2500,
+          "favourite": false,
+          "position": 20700000
+        },
+        {
+          "id": "210",
+          "name": "7Up Lemon Rose",
+          "description": "Bebida individual.",
+          "price": 2500,
+          "favourite": false,
+          "position": 21100000
+        },
+        {
+          "id": "211",
+          "name": "Canada Dry Tónica",
+          "description": "Bebida individual.",
+          "price": 2500,
+          "favourite": false,
+          "position": 21500000
+        },
+        {
+          "id": "212",
+          "name": "Fentiman's (Variedades)",
+          "description": "Botellín botánico premium.",
+          "price": 3200,
+          "favourite": false,
+          "position": 22000000
+        },
+        {
+          "id": "213",
+          "name": "Jugo Natural de Fruta (Temporada)",
+          "description": "Jugo natural según disponibilidad de temporada.",
+          "price": 3900,
+          "favourite": false,
+          "position": 22400000
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "name": "Mojitos",
+      "parent_id": "5",
+      "position": 3100000,
+      "products": [
+        {
+          "id": "31",
+          "name": "Mojito Cubano",
+          "description": "Ron blanco, hierbabuena fresca, limón de pica, azúcar y soda.",
+          "price": 6990,
+          "favourite": false,
+          "position": 18800000
+        },
+        {
+          "id": "32",
+          "name": "Mojito Sabores",
+          "description": "Elegir sabor: Maracuyá, Mango, Frambuesa o Berries.",
+          "price": 7490,
+          "favourite": false,
+          "position": 19300000
+        },
+        {
+          "id": "33",
+          "name": "Mojito Coco",
+          "description": "Ron, Malibú coco, menta fresca, limón y soda.",
+          "price": 7990,
+          "favourite": false,
+          "position": 19800000
+        },
+        {
+          "id": "34",
+          "name": "Mojito Apple",
+          "description": "Con toque de manzana verde.",
+          "price": 8490,
+          "favourite": false,
+          "position": 20400000
+        },
+        {
+          "id": "35",
+          "name": "Mojito Jägermeister",
+          "description": "Con Jägermeister, hierbabuena, limón y soda.",
+          "price": 8900,
+          "favourite": false,
+          "position": 20800000
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "name": "Platos Vegetarianos",
+      "parent_id": "17",
+      "position": 3500000,
+      "products": [
+        {
+          "id": "247",
+          "name": "China Town (Veggie)",
+          "description": "Seis gyosas artesanales de setas, champiñón París y jengibre + dos panecillos Gua Bao al vapor de verduras al wok.",
+          "price": 13900,
+          "favourite": false,
+          "position": 600000
+        },
+        {
+          "id": "248",
+          "name": "Limeña Ve! (Veggie)",
+          "description": "Champiñones salteados al wok con cebolla morada, tomate fresco y cilantro + papas fritas al ajo y salsa a elección.",
+          "price": 24500,
+          "favourite": false,
+          "position": 2400000
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "name": "Promos Barra (2x / 3x)",
+      "parent_id": "19",
+      "position": 3700000,
+      "products": [
+        {
+          "id": "252",
+          "name": "[LUN/MIÉ] 2 Piscolas",
+          "description": "Promoción Lunes (Maldición Gitana) y Miércoles (Toby). Incluye bebida normal (+$1.500 Red Bull).",
+          "price": 8900,
+          "favourite": false,
+          "position": 900000
+        },
+        {
+          "id": "253",
+          "name": "[LUN/MAR] 2 Spritz Todos",
+          "description": "Promoción Lunes (Maldición Gitana) y Martes (Chicas). Aperol, Ramazzotti, Limoncello, Lemon Rose, Sandía o St. Germain.",
+          "price": 12900,
+          "favourite": false,
+          "position": 2500000
+        },
+        {
+          "id": "254",
+          "name": "[LUN] 2 Gin Tonic / Pink Tonic",
+          "description": "Promoción Lunes (Maldición Gitana) todo el día.",
+          "price": 10900,
+          "favourite": false,
+          "position": 4100000
+        },
+        {
+          "id": "255",
+          "name": "[MAR 19-21h] Copa Espumante",
+          "description": "Promoción Martes (Chicas) exclusiva de 19:00 a 21:00 h (baja de $4.490 a $2.500).",
+          "price": 2500,
+          "favourite": false,
+          "position": 5300000
+        },
+        {
+          "id": "256",
+          "name": "[MAR] 2 Mojitos Clásico / Sabores",
+          "description": "Promoción Martes (Chicas) todo el día. Cubano y Sabores (excluye Coco, Apple y Jägermeister).",
+          "price": 10900,
+          "favourite": false,
+          "position": 6800000
+        },
+        {
+          "id": "257",
+          "name": "[MAR] 2 Mojitos Coco / Apple / Jäger",
+          "description": "Promoción Martes (Chicas) todo el día para variedades premium.",
+          "price": 11900,
+          "favourite": false,
+          "position": 8000000
+        },
+        {
+          "id": "258",
+          "name": "[MIÉ] 2 Schop Cualquiera",
+          "description": "Promoción Miércoles (Toby) todo el día. Torobayo, Valdivia Pale Lager, Guayacán Papaya o Heineken.",
+          "price": 9900,
+          "favourite": false,
+          "position": 9000000
+        },
+        {
+          "id": "259",
+          "name": "[MIÉ] 2 Whisky JW Red / Ballantines",
+          "description": "Promoción Miércoles (Toby) todo el día. Incluye bebida normal.",
+          "price": 10490,
+          "favourite": false,
+          "position": 10000000
+        },
+        {
+          "id": "260",
+          "name": "[MIÉ] Brancacola Ferchetto 800cc",
+          "description": "Promoción Miércoles (Toby) todo el día. Baja de $11.900 a $9.900.",
+          "price": 9900,
+          "favourite": false,
+          "position": 10600000
+        },
+        {
+          "id": "261",
+          "name": "[JUE] 2 Sours",
+          "description": "Promoción Jueves (After Office) todo el día.",
+          "price": 8900,
+          "favourite": false,
+          "position": 11400000
+        },
+        {
+          "id": "262",
+          "name": "[JUE] 2 Tequila Blue / Margarita",
+          "description": "Promoción Jueves (After Office) todo el día.",
+          "price": 10900,
+          "favourite": false,
+          "position": 12200000
+        },
+        {
+          "id": "263",
+          "name": "[JUE] 3 Piscolas $12.900",
+          "description": "Promoción Jueves (After Office) todo el día.",
+          "price": 12900,
+          "favourite": false,
+          "position": 12700000
+        },
+        {
+          "id": "265",
+          "name": "[VIE 19-23h] 3 Schop Heineken",
+          "description": "Promoción Viernes (Sociales) exclusiva de 19:00 a 23:00 h.",
+          "price": 12900,
+          "favourite": false,
+          "position": 14100000
+        },
+        {
+          "id": "266",
+          "name": "[VIE 19-23h] 3 Piscolas $13.900",
+          "description": "Promoción Viernes (Sociales) exclusiva de 19:00 a 23:00 h.",
+          "price": 13900,
+          "favourite": false,
+          "position": 14700000
+        },
+        {
+          "id": "267",
+          "name": "[VIE 19-23h] 4 Tequilazos",
+          "description": "Promoción Viernes (Sociales) exclusiva de 19:00 a 23:00 h.",
+          "price": 12900,
+          "favourite": false,
+          "position": 15300000
+        },
+        {
+          "id": "269",
+          "name": "[SÁB 19:30-23:30] 2 Cócteles Autor",
+          "description": "Promoción Sábado (Autor) exclusiva de 19:30 a 23:30 h.",
+          "price": 14900,
+          "favourite": false,
+          "position": 16400000
+        },
+        {
+          "id": "270",
+          "name": "[SÁB 19:30-23:30] 2 Negroni/Old Fash/Esp",
+          "description": "Promoción Sábado (Autor) exclusiva de 19:30 a 23:30 h.",
+          "price": 11900,
+          "favourite": false,
+          "position": 17100000
+        },
+        {
+          "id": "331",
+          "name": "[DIARIA] 2 Schop Kunstmann Promo",
+          "description": null,
+          "price": 10900,
+          "favourite": false,
+          "position": 32500000
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "name": "Rolls de Autor",
+      "parent_id": "16",
+      "position": 3800000,
+      "products": [
+        {
+          "id": "241",
+          "name": "Manutara (Roll)",
+          "description": "Atún rojo y palta envuelto en queso crema, coronado con papaya confitada en chimichurri y humo aromático.",
+          "price": 14400,
+          "favourite": false,
+          "position": 1000000
+        },
+        {
+          "id": "242",
+          "name": "Mango Fire (Roll)",
+          "description": "Salmón furai crocante, queso crema y cebollín, envuelto en láminas de mango flambeado y tajín.",
+          "price": 14400,
+          "favourite": false,
+          "position": 2600000
+        },
+        {
+          "id": "244",
+          "name": "Furai Sin Arroz (Roll)",
+          "description": "Salmón fresco, palta y queso crema apanados en panko crocante sobre espejo de mango y maracuyá.",
+          "price": 14200,
+          "favourite": false,
+          "position": 5100000
+        },
+        {
+          "id": "245",
+          "name": "Buba Gump (Roll)",
+          "description": "Camarón furai, cebollín y queso crema envuelto en palta y coronado con camarón acevichado.",
+          "price": 14200,
+          "favourite": false,
+          "position": 6400000
+        },
+        {
+          "id": "246",
+          "name": "Sake Furai (Roll)",
+          "description": "Camarón, queso crema, cebolla morada y salmón apanado en panko crocante con salsa furai de la casa.",
+          "price": 14200,
+          "favourite": false,
+          "position": 8300000
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "name": "Rones",
+      "parent_id": "8",
+      "position": 3900000,
+      "products": [
+        {
+          "id": "154",
+          "name": "Havana Club Añejo Especial",
+          "description": "Incluye bebida (+$1.500 Red Bull).",
+          "price": 6490,
+          "favourite": false,
+          "position": 20300000
+        },
+        {
+          "id": "156",
+          "name": "Havana Club 7 Años",
+          "description": "Incluye bebida (+$1.500 Red Bull).",
+          "price": 7990,
+          "favourite": false,
+          "position": 21400000
+        },
+        {
+          "id": "157",
+          "name": "Combo 2 Cortos Ron + Red Bull + Bebida",
+          "description": "Promo 2 cortos de ron + 1 Red Bull + 1 bebida.",
+          "price": 11990,
+          "favourite": false,
+          "position": 21700000
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "name": "Schops, Botellines & Coctelería Sol",
+      "parent_id": "9",
+      "position": 4000000,
+      "products": [
+        {
+          "id": "175",
+          "name": "Schop Kunstmann Torobayo 500 cc",
+          "description": "Schop 500 cc.",
+          "price": 5900,
+          "favourite": true,
+          "position": 1400000
+        },
+        {
+          "id": "176",
+          "name": "Schop Kunstmann Valdivia Pale Lager 500 cc",
+          "description": "Schop 500 cc.",
+          "price": 5900,
+          "favourite": false,
+          "position": 3100000
+        },
+        {
+          "id": "177",
+          "name": "Schop Guayacán Papaya 500 cc",
+          "description": "Schop 500 cc.",
+          "price": 5900,
+          "favourite": false,
+          "position": 4600000
+        },
+        {
+          "id": "178",
+          "name": "Schop Heineken 500 cc",
+          "description": "Schop 500 cc.",
+          "price": 5500,
+          "favourite": true,
+          "position": 5900000
+        },
+        {
+          "id": "179",
+          "name": "Botellín Sol 330 cc",
+          "description": "Botellín 330 cc.",
+          "price": 3800,
+          "favourite": false,
+          "position": 6300000
+        },
+        {
+          "id": "180",
+          "name": "Botellín Heineken 0.0 (Sin Alcohol)",
+          "description": "Cerveza sin alcohol 330 cc.",
+          "price": 3800,
+          "favourite": false,
+          "position": 7700000
+        },
+        {
+          "id": "181",
+          "name": "Botellín Kunstmann Sin Alcohol",
+          "description": "Cerveza sin alcohol 330 cc.",
+          "price": 3800,
+          "favourite": false,
+          "position": 8700000
+        },
+        {
+          "id": "182",
+          "name": "Sol Tropical (Coctelería con Sol)",
+          "description": "Cerveza Sol, jugo de limón, jugo base de mango, toque de ají y borde de sal.",
+          "price": 4900,
+          "favourite": false,
+          "position": 10200000
+        },
+        {
+          "id": "183",
+          "name": "Sol de Verano (Coctelería con Sol)",
+          "description": "Cerveza Sol, jugo de limón, jugo de ají, pepino fresco, pimienta negra y borde de sal.",
+          "price": 4900,
+          "favourite": false,
+          "position": 10800000
+        },
+        {
+          "id": "329",
+          "name": "Schop IPA 500 cc",
+          "description": null,
+          "price": 5900,
+          "favourite": false,
+          "position": 32400000
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "name": "Sours",
+      "parent_id": "5",
+      "position": 4200000,
+      "products": [
+        {
+          "id": "23",
+          "name": "Pisco Sour Clásico",
+          "description": "Pisco, jugo de limón recién exprimido y jarabe simple.",
+          "price": 5500,
+          "favourite": true,
+          "position": 13800000
+        },
+        {
+          "id": "24",
+          "name": "Serena Sour",
+          "description": "Pisco, papaya local, limón y jarabe simple.",
+          "price": 5500,
+          "favourite": false,
+          "position": 14500000
+        },
+        {
+          "id": "25",
+          "name": "Huesillo Sour",
+          "description": "Pisco, jugo de huesillo, limón y jarabe simple.",
+          "price": 5500,
+          "favourite": false,
+          "position": 14900000
+        },
+        {
+          "id": "26",
+          "name": "Amaretto Sour",
+          "description": "Amaretto, jugo de limón y jarabe simple.",
+          "price": 5990,
+          "favourite": false,
+          "position": 15400000
+        },
+        {
+          "id": "27",
+          "name": "Whisky Sour",
+          "description": "Whisky, jugo de limón y jarabe simple.",
+          "price": 6490,
+          "favourite": false,
+          "position": 16600000
+        },
+        {
+          "id": "28",
+          "name": "Disaronno Sour",
+          "description": "Amaretto Disaronno, jugo de limón y jarabe simple.",
+          "price": 7490,
+          "favourite": false,
+          "position": 16800000
+        },
+        {
+          "id": "29",
+          "name": "Pisco Sour Catedral",
+          "description": "Formato Catedral doble.",
+          "price": 9990,
+          "favourite": false,
+          "position": 17400000
+        },
+        {
+          "id": "30",
+          "name": "Pisco Sour Vaticano",
+          "description": "Formato Vaticano para compartir.",
+          "price": 14990,
+          "favourite": false,
+          "position": 18200000
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "Spritz",
+      "parent_id": "5",
+      "position": 4300000,
+      "products": [
+        {
+          "id": "36",
+          "name": "Aperol Spritz",
+          "description": "Aperol, espumante brut, soda y rodaja de naranja.",
+          "price": 7490,
+          "favourite": true,
+          "position": 21200000
+        },
+        {
+          "id": "37",
+          "name": "Ramazzotti Spritz",
+          "description": "Ramazzotti Rosato, espumante brut y soda.",
+          "price": 7490,
+          "favourite": true,
+          "position": 21800000
+        },
+        {
+          "id": "38",
+          "name": "Ramazzotti Limoncello Spritz",
+          "description": "Ramazzotti Limoncello, espumante brut y soda.",
+          "price": 7490,
+          "favourite": false,
+          "position": 22100000
+        },
+        {
+          "id": "39",
+          "name": "Ramazzotti Lemon Rose Spritz",
+          "description": "Ramazzotti Rosato, 7Up Lemon Rose y espumante.",
+          "price": 7490,
+          "favourite": false,
+          "position": 22600000
+        },
+        {
+          "id": "40",
+          "name": "Spritz Sandía",
+          "description": "Spritz refrescante de sandía y espumante.",
+          "price": 8990,
+          "favourite": false,
+          "position": 22900000
+        },
+        {
+          "id": "41",
+          "name": "St. Germain Spritz",
+          "description": "Licor de flor de saúco St. Germain, espumante brut y soda.",
+          "price": 9900,
+          "favourite": false,
+          "position": 23200000
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "name": "Tablas & Principales",
+      "parent_id": "14",
+      "position": 4400000,
+      "products": [
+        {
+          "id": "230",
+          "name": "Lomo Liso en Costra de Sal de Mar & Chimi Rústico",
+          "description": "Bife de lomo liso (350 g) sellado en costra de sal de mar gruesa con chimichurri casero de ají cacho de cabra.",
+          "price": 19900,
+          "favourite": true,
+          "position": 800000
+        },
+        {
+          "id": "231",
+          "name": "Ese Mar Que Tranquilo Te Baña",
+          "description": "Selección marina 2 temperaturas: ceviche salmón y tartar atún (frío) + ostiones parmesana y camarones apanados (caliente) + focaccia.",
+          "price": 32900,
+          "favourite": false,
+          "position": 2100000
+        },
+        {
+          "id": "232",
+          "name": "Brochetazo",
+          "description": "Brochetas de carnes (filete, cerdo, pollo, longaniza) y mariscos (camarón, ostión, atún, salmón) + 5 sopaipillas, papas gajo, mayo y pebre.",
+          "price": 34900,
+          "favourite": false,
+          "position": 3500000
+        },
+        {
+          "id": "233",
+          "name": "Mar y Tierra",
+          "description": "Camarones seleccionados y pechuga de pollo salteados al fuego con cebollín en reducción cítrica + papas fritas a la provenzal.",
+          "price": 24500,
+          "favourite": false,
+          "position": 5500000
+        },
+        {
+          "id": "234",
+          "name": "A Todo Chancho",
+          "description": "Cortes de vacuno y tocino crocante a la plancha en reducción demi-glace + papas fritas.",
+          "price": 24500,
+          "favourite": false,
+          "position": 6200000
+        },
+        {
+          "id": "235",
+          "name": "Limeña Pe!",
+          "description": "Trozos de filete de vacuno salteados al wok con cebolla morada, tomate y cilantro + papas fritas al ajo y salsa a elección.",
+          "price": 24500,
+          "favourite": false,
+          "position": 7900000
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "name": "Tequilas & Shots",
+      "parent_id": "8",
+      "position": 4500000,
+      "products": [
+        {
+          "id": "158",
+          "name": "Tequilazo",
+          "description": "Shot individual.",
+          "price": 3990,
+          "favourite": false,
+          "position": 22200000
+        },
+        {
+          "id": "159",
+          "name": "Olmeca Silver",
+          "description": "Copa / Shot.",
+          "price": 4500,
+          "favourite": false,
+          "position": 22500000
+        },
+        {
+          "id": "160",
+          "name": "Avión Reposado",
+          "description": "Copa / Shot.",
+          "price": 6500,
+          "favourite": false,
+          "position": 22700000
+        },
+        {
+          "id": "161",
+          "name": "1800 Cristalino",
+          "description": "Copa / Shot.",
+          "price": 6990,
+          "favourite": false,
+          "position": 23000000
+        },
+        {
+          "id": "162",
+          "name": "Herradura Reposado",
+          "description": "Copa / Shot.",
+          "price": 7490,
+          "favourite": false,
+          "position": 23300000
+        },
+        {
+          "id": "163",
+          "name": "Herradura Añejo",
+          "description": "Copa / Shot.",
+          "price": 7490,
+          "favourite": false,
+          "position": 23600000
+        },
+        {
+          "id": "164",
+          "name": "Herradura Ultra",
+          "description": "Copa / Shot.",
+          "price": 8990,
+          "favourite": false,
+          "position": 23900000
+        },
+        {
+          "id": "165",
+          "name": "Don Julio Silver",
+          "description": "Copa / Shot.",
+          "price": 9990,
+          "favourite": false,
+          "position": 24200000
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "name": "Valle del Choapa",
+      "parent_id": "6",
+      "position": 4600000,
+      "products": [
+        {
+          "id": "297",
+          "name": "Bou Legado 40° Reservado",
+          "description": "Valle del Choapa • Pisco Reservado Artesanal • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7990,
+          "favourite": false,
+          "position": 29300000,
+          "bottle_price": 63920
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Valle del Elqui",
+      "parent_id": "6",
+      "position": 4700000,
+      "products": [
+        {
+          "id": "68",
+          "name": "Álamo Reservado 40°",
+          "description": "Valle del Elqui • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 100000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "69",
+          "name": "Alto del Carmen Especial 35°",
+          "description": "Valle del Elqui • Pisco Especial • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5500,
+          "favourite": true,
+          "position": 1700000,
+          "bottle_price": 44000
+        },
+        {
+          "id": "70",
+          "name": "Alto del Carmen Reservado 40°",
+          "description": "Valle del Elqui • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": true,
+          "position": 3300000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "71",
+          "name": "Alto del Carmen Doble Destilado 40°",
+          "description": "Valle del Elqui • Doble Destilado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 4800000,
+          "bottle_price": 62000
+        },
+        {
+          "id": "72",
+          "name": "Alto del Carmen Cumbre 40°",
+          "description": "Valle del Elqui • Gran Pisco Envejecido • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8900,
+          "favourite": false,
+          "position": 6100000,
+          "bottle_price": 71200
+        },
+        {
+          "id": "73",
+          "name": "Alto del Carmen Etiqueta Negra 40°",
+          "description": "Valle del Elqui • Pisco Envejecido en Roble • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7900,
+          "favourite": false,
+          "position": 7400000,
+          "bottle_price": 63200
+        },
+        {
+          "id": "74",
+          "name": "Amauta Transparente 40°",
+          "description": "Valle del Elqui • Pisco Transparente • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 8500000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "75",
+          "name": "Cumbres Reservado 40°",
+          "description": "Valle del Elqui • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 9700000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "76",
+          "name": "Cumbres Transparente 40°",
+          "description": "Valle del Elqui • Pisco Transparente • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 10500000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "77",
+          "name": "Endémico Blend 40°",
+          "description": "Valle del Elqui • Blend Varietal Moscatel • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 11100000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "78",
+          "name": "Espíritu de los Andes 40°",
+          "description": "Valle del Elqui • Co-destilación Moscatel • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7500,
+          "favourite": false,
+          "position": 12000000,
+          "bottle_price": 60000
+        },
+        {
+          "id": "79",
+          "name": "Espíritu del Elqui 40°",
+          "description": "Valle del Elqui • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7500,
+          "favourite": false,
+          "position": 12600000,
+          "bottle_price": 60000
+        },
+        {
+          "id": "80",
+          "name": "Hacienda La Torre Envejecido 43°",
+          "description": "Valle del Elqui • Pisco Envejecido Potente • 43°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6490,
+          "favourite": false,
+          "position": 13100000,
+          "bottle_price": 51920
+        },
+        {
+          "id": "81",
+          "name": "Huellas Ancestrales Transparente 40°",
+          "description": "Valle del Elqui • Pisco Transparente • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6490,
+          "favourite": false,
+          "position": 13600000,
+          "bottle_price": 51920
+        },
+        {
+          "id": "82",
+          "name": "Doña Josefa Transparente 40°",
+          "description": "Valle del Elqui • Pisco Transparente • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 14300000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "83",
+          "name": "Fundo Los Nichos 35°",
+          "description": "Valle del Elqui • Pisco Patrimonial Artesanal • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5900,
+          "favourite": false,
+          "position": 14800000,
+          "bottle_price": 47200
+        },
+        {
+          "id": "84",
+          "name": "Monte Fraile Transparente 37.5°",
+          "description": "Valle del Elqui • Pisco Transparente • 37.5°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8500,
+          "favourite": false,
+          "position": 15700000,
+          "bottle_price": 68000
+        },
+        {
+          "id": "85",
+          "name": "Monte Fraile Reposado 37.5°",
+          "description": "Valle del Elqui • Pisco Reposado en Madera • 37.5°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8900,
+          "favourite": false,
+          "position": 16100000,
+          "bottle_price": 71200
+        },
+        {
+          "id": "86",
+          "name": "Pisco Perry Barne's 40°",
+          "description": "Valle del Elqui • Doble Destilado Artesanal • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 11900,
+          "favourite": false,
+          "position": 16900000,
+          "bottle_price": 95200
+        },
+        {
+          "id": "87",
+          "name": "Puma Lenga Envejecido 40°",
+          "description": "Valle del Elqui • Envejecido en Madera de Lenga • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 17500000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "88",
+          "name": "Puma Patagonia Transparente 40°",
+          "description": "Valle del Elqui • Pisco Transparente Filtrado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 18300000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "89",
+          "name": "Republicano Reserva 40°",
+          "description": "Valle del Elqui • Pisco Reserva Escuela Artesanal • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 18900000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "90",
+          "name": "Republicano Triple Destilado Moscatel 40°",
+          "description": "Valle del Elqui • Triple Destilado Moscatel • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 19500000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "91",
+          "name": "Somerville 40°",
+          "description": "Valle del Elqui • Pisco Premium de Autor • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9900,
+          "favourite": false,
+          "position": 20000000,
+          "bottle_price": 79200
+        },
+        {
+          "id": "92",
+          "name": "Tamay Envejecido 40°",
+          "description": "Valle del Elqui • Pisco Envejecido en Roble • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 20500000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "93",
+          "name": "Valle Luna 35°",
+          "description": "Valle del Elqui • Doble Destilado Ligero • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5900,
+          "favourite": false,
+          "position": 21000000,
+          "bottle_price": 47200
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "name": "Valle del Limarí",
+      "parent_id": "6",
+      "position": 4800000,
+      "products": [
+        {
+          "id": "94",
+          "name": "Black Heron 43°",
+          "description": "Valle del Limarí • Pisco Ahumado • 43°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9900,
+          "favourite": false,
+          "position": 21300000,
+          "bottle_price": 88900
+        },
+        {
+          "id": "95",
+          "name": "Chañaral de Carén 46°",
+          "description": "Valle del Limarí • Pisco Reservado • 46°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 21600000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "96",
+          "name": "El Gobernador Reservado 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 21900000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "97",
+          "name": "El Gobernador Especial 35°",
+          "description": "Valle del Limarí • Pisco Especial • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5900,
+          "favourite": false,
+          "position": 22300000,
+          "bottle_price": 47200
+        },
+        {
+          "id": "98",
+          "name": "Juliá 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7990,
+          "favourite": false,
+          "position": 22800000,
+          "bottle_price": 63920
+        },
+        {
+          "id": "99",
+          "name": "Mal Paso Especial 35°",
+          "description": "Valle del Limarí • Pisco Especial • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5500,
+          "favourite": false,
+          "position": 23100000,
+          "bottle_price": 44000
+        },
+        {
+          "id": "100",
+          "name": "Mal Paso Ícono 40°",
+          "description": "Valle del Limarí • Gran Pisco • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8900,
+          "favourite": false,
+          "position": 23400000,
+          "bottle_price": 71200
+        },
+        {
+          "id": "101",
+          "name": "Mal Paso Pedro Jiménez 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 23700000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "102",
+          "name": "Mal Paso Reservado 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5990,
+          "favourite": false,
+          "position": 24000000,
+          "bottle_price": 47920
+        },
+        {
+          "id": "103",
+          "name": "Mistral 35°",
+          "description": "Valle del Limarí • Pisco Especial • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5500,
+          "favourite": false,
+          "position": 24400000,
+          "bottle_price": 44000
+        },
+        {
+          "id": "104",
+          "name": "Mistral Apple 35°",
+          "description": "Valle del Limarí • Licor de Pisco • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 24700000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "105",
+          "name": "Mistral Honey 35°",
+          "description": "Valle del Limarí • Licor de Pisco • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 25000000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "106",
+          "name": "Mistral Gran Nobel 40°",
+          "description": "Valle del Limarí • Gran Pisco • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 11900,
+          "favourite": false,
+          "position": 25300000,
+          "bottle_price": 95200
+        },
+        {
+          "id": "107",
+          "name": "Mistral Nobel 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": true,
+          "position": 25600000,
+          "bottle_price": 55200
+        },
+        {
+          "id": "108",
+          "name": "Mistral Nobel Barrica Tostada 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 25900000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "109",
+          "name": "Mistral Nobel Cristalino 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 26200000,
+          "bottle_price": 59920
+        },
+        {
+          "id": "110",
+          "name": "Mistral Selección de Barricas 40°",
+          "description": "Valle del Limarí • Gran Pisco • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 14900,
+          "favourite": false,
+          "position": 26500000,
+          "bottle_price": 119200
+        },
+        {
+          "id": "111",
+          "name": "Norterra Añejado 35°",
+          "description": "Valle del Limarí • Pisco Especial • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5900,
+          "favourite": false,
+          "position": 26800000,
+          "bottle_price": 47200
+        },
+        {
+          "id": "112",
+          "name": "Norterra Transparente 35°",
+          "description": "Valle del Limarí • Pisco Especial • 35°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5900,
+          "favourite": false,
+          "position": 27000000,
+          "bottle_price": 47200
+        },
+        {
+          "id": "113",
+          "name": "Ovalle Envejecido 40°",
+          "description": "Valle del Limarí • Gran Pisco • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 11900,
+          "favourite": false,
+          "position": 27400000,
+          "bottle_price": 95200
+        },
+        {
+          "id": "114",
+          "name": "Reina Victoria VX Roble Francés 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7900,
+          "favourite": false,
+          "position": 27700000,
+          "bottle_price": 63200
+        },
+        {
+          "id": "115",
+          "name": "Reina Victoria VS Roble Americano 40°",
+          "description": "Valle del Limarí • Pisco Reservado • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7900,
+          "favourite": false,
+          "position": 28000000,
+          "bottle_price": 63200
+        },
+        {
+          "id": "116",
+          "name": "Tololo Black 40°",
+          "description": "Valle del Limarí • Gran Pisco • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 10900,
+          "favourite": false,
+          "position": 28300000,
+          "bottle_price": 87200
+        },
+        {
+          "id": "117",
+          "name": "Tololo Blue 40°",
+          "description": "Valle del Limarí • Pisco Transparente • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9900,
+          "favourite": false,
+          "position": 28600000,
+          "bottle_price": 88900
+        },
+        {
+          "id": "295",
+          "name": "Tres R Low Baja Graduación 20°",
+          "description": "Valle del Limarí • Pisco Ligero • 20°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5500,
+          "favourite": false,
+          "position": 28900000,
+          "bottle_price": 44000
+        },
+        {
+          "id": "296",
+          "name": "Waqar 40°",
+          "description": "Valle del Limarí • Pisco Ultra Premium • 40°. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 10900,
+          "favourite": false,
+          "position": 29200000,
+          "bottle_price": 87200
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "name": "Vodkas",
+      "parent_id": "8",
+      "position": 5000000,
+      "products": [
+        {
+          "id": "146",
+          "name": "Stoli",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 5500,
+          "favourite": false,
+          "position": 15900000
+        },
+        {
+          "id": "147",
+          "name": "Puklaro (Artesanal Regional)",
+          "description": "Vodka artesanal regional. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 16200000
+        },
+        {
+          "id": "148",
+          "name": "Absolut Blue",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6900,
+          "favourite": false,
+          "position": 16700000
+        },
+        {
+          "id": "149",
+          "name": "Absolut Raspberry",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7200,
+          "favourite": false,
+          "position": 17300000
+        },
+        {
+          "id": "150",
+          "name": "Absolut Pears",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7200,
+          "favourite": false,
+          "position": 17900000
+        },
+        {
+          "id": "152",
+          "name": "Absolut Elyx",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9490,
+          "favourite": false,
+          "position": 19100000
+        },
+        {
+          "id": "153",
+          "name": "Grey Goose",
+          "description": "Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 10490,
+          "favourite": false,
+          "position": 19700000
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "name": "Whiskies - Blend",
+      "parent_id": "8",
+      "position": 5100000,
+      "products": [
+        {
+          "id": "274",
+          "name": "Ballantine's Finest (Escocia)",
+          "description": "Escocia • Blend. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6490,
+          "favourite": true,
+          "position": 27200000
+        },
+        {
+          "id": "275",
+          "name": "Ballantine's 7 Bourbon Finish (Escocia)",
+          "description": "Escocia • Blend acabado en barrica de bourbon. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 7490,
+          "favourite": false,
+          "position": 27500000
+        },
+        {
+          "id": "276",
+          "name": "Ballantine's Wild (Escocia)",
+          "description": "Escocia • Blend. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6490,
+          "favourite": false,
+          "position": 27800000
+        },
+        {
+          "id": "277",
+          "name": "Ballantine's Sunshine (Escocia)",
+          "description": "Escocia • Blend. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6490,
+          "favourite": false,
+          "position": 28100000
+        },
+        {
+          "id": "278",
+          "name": "Chivas Regal 12 años (Escocia)",
+          "description": "Escocia • Scotch Blend 12 años. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9990,
+          "favourite": false,
+          "position": 28400000
+        },
+        {
+          "id": "279",
+          "name": "Chivas Regal ClearGold (Escocia)",
+          "description": "Escocia • Blend. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9490,
+          "favourite": false,
+          "position": 28700000
+        },
+        {
+          "id": "280",
+          "name": "Chivas Regal 18 años Gold Signature (Escocia)",
+          "description": "Escocia • Scotch Blend 18 años. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 17900,
+          "favourite": false,
+          "position": 29000000
+        },
+        {
+          "id": "281",
+          "name": "Johnnie Walker Black (Escocia)",
+          "description": "Escocia • Scotch Blend 12 años. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8490,
+          "favourite": true,
+          "position": 29400000
+        },
+        {
+          "id": "282",
+          "name": "Johnnie Walker Blue (Escocia)",
+          "description": "Escocia • Scotch Blend Ultra Premium. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 39900,
+          "favourite": false,
+          "position": 29600000
+        },
+        {
+          "id": "283",
+          "name": "Johnnie Walker Double Black (Escocia)",
+          "description": "Escocia • Scotch Blend ahumado. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9490,
+          "favourite": false,
+          "position": 29900000
+        },
+        {
+          "id": "284",
+          "name": "Johnnie Walker Red (Escocia)",
+          "description": "Escocia • Scotch Blend. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6490,
+          "favourite": true,
+          "position": 30100000
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "name": "Whiskies - Bourbon",
+      "parent_id": "8",
+      "position": 5200000,
+      "products": [
+        {
+          "id": "286",
+          "name": "Bulleit Bourbon (Estados Unidos)",
+          "description": "Estados Unidos • Kentucky Straight Bourbon. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8900,
+          "favourite": false,
+          "position": 30500000
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "name": "Whiskies - Irish",
+      "parent_id": "8",
+      "position": 5300000,
+      "products": [
+        {
+          "id": "285",
+          "name": "Jameson (Irlanda)",
+          "description": "Irlanda • Irish Whiskey. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 6990,
+          "favourite": false,
+          "position": 30300000
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "name": "Whiskies - Single Malt",
+      "parent_id": "8",
+      "position": 5400000,
+      "products": [
+        {
+          "id": "287",
+          "name": "Glenfiddich 15 años (Escocia)",
+          "description": "Escocia • Single Malt 15 años. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 16490,
+          "favourite": false,
+          "position": 30700000
+        },
+        {
+          "id": "288",
+          "name": "The Glenlivet 15 años (Escocia)",
+          "description": "Escocia • Single Malt 15 años. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 16490,
+          "favourite": false,
+          "position": 30800000
+        },
+        {
+          "id": "289",
+          "name": "The Glenlivet 18 años (Escocia)",
+          "description": "Escocia • Single Malt 18 años. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 23900,
+          "favourite": false,
+          "position": 30900000
+        },
+        {
+          "id": "290",
+          "name": "The Glenlivet Founder's Reserve (Escocia)",
+          "description": "Escocia • Single Malt. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 9490,
+          "favourite": false,
+          "position": 31000000
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "name": "Whiskies - Tennessee Whiskey",
+      "parent_id": "8",
+      "position": 5500000,
+      "products": [
+        {
+          "id": "291",
+          "name": "Jack Daniel's Apple (Estados Unidos)",
+          "description": "Estados Unidos • Tennessee Whiskey. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8490,
+          "favourite": false,
+          "position": 31100000
+        },
+        {
+          "id": "292",
+          "name": "Jack Daniel's Fire (Estados Unidos)",
+          "description": "Estados Unidos • Tennessee Whiskey. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8490,
+          "favourite": false,
+          "position": 31200000
+        },
+        {
+          "id": "293",
+          "name": "Jack Daniel's Honey (Estados Unidos)",
+          "description": "Estados Unidos • Tennessee Whiskey. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8490,
+          "favourite": false,
+          "position": 31300000
+        },
+        {
+          "id": "294",
+          "name": "Jack Daniel's Old N°7 (Estados Unidos)",
+          "description": "Estados Unidos • Tennessee Whiskey. Incluye bebida o tónica (+$1.500 Red Bull).",
+          "price": 8490,
+          "favourite": true,
+          "position": 31400000
+        }
+      ]
+    }
+  ],
+  "total_products": 289
+}

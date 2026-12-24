@@ -1,0 +1,29 @@
+# Cisternas 2039 (La Serena, Chile)
+
+> Gastrobar nocturno, coctelería de autor, cocina para compartir, Cisternas Stand Up Comedy, Astrochela y "El Templo del Pisco" (#1 de la Región de Coquimbo con 53+ etiquetas de pisco de los valles del Elqui, Limarí y Choapa). Ubicado en Av. Juan Cisternas 2039, La Serena, con estacionamiento privado gratuito con guardia.
+
+## Datos Verificados del Local
+- Nombre oficial: Cisternas 2039 ("2039" forma parte del nombre y dirección).
+- Dirección: Av. Juan Cisternas 2039, La Serena, Región de Coquimbo, Chile (-29.9209801, -71.2463136).
+- Estacionamiento: Estacionamiento privado gratuito dentro del recinto con guardia en acceso.
+- Atención general: Por orden de llegada en bar; coordinación directa vía WhatsApp (+56 9 8520 9456) para consultas, reservas de La Terapia® y eventos.
+- Correo de contacto y cotizaciones: cisternas2039@gmail.com
+- Regla de tolerancia en reservas confirmadas: Máximo 15 minutos desde la hora confirmada en cumpleaños, eventos y reservas; luego la mesa se libera.
+
+## Horarios Oficiales (America/Santiago)
+- Lunes: Cerrado hasta el 27 de diciembre. Desde el lunes 28 de diciembre abre todos los lunes 18:00–00:00 (Maldición Gitana).
+- Martes: 18:00–00:00 (Noche de Chicas + 1er martes de cada mes excepto enero y febrero: Astrochela en alianza con NOIRLab / Observatorio Vera C. Rubin, 2 charlas desde 19:00 hrs en punto, entrada liberada y sin reserva).
+- Miércoles: 18:00–00:30 (Miércoles de Toby).
+- Jueves: 18:00–01:30 (After Office).
+- Viernes: 18:00–03:00 (Viernes Sociales + La Terapia® noche exclusiva para mujeres, llegada máx. 21:00 hrs).
+- Sábado: 19:00–03:00 (Copa y Mesa).
+- Domingo: Cerrado.
+
+## Páginas Principales
+- [Inicio](https://cisternas2039.cl/): Visión general de Cisternas 2039, favoritos de cocina, rotación aleatoria de etiquetas de El Templo del Pisco, Astrochela, horarios oficiales destacados, Google Maps, Waze, WhatsApp y correo.
+- [Carta](https://cisternas2039.cl/carta.html): Carta en vivo sincronizada con el sistema del bar (32 categorías y 289 productos activos) dividida en Barra unificada (Selección de barra, Coctelería de autor, Sours, Spritz, Gin, Clásicos, Shots/Destilados y Mocktails), Cocina (Entradas y Tablas) y El Templo del Pisco.
+- [El Templo del Pisco](https://cisternas2039.cl/templo-del-pisco.html): Catálogo dedicado de las 53+ etiquetas de pisco regional (Elqui, Limarí y Choapa) con filtros por valle, guarda, buscador y rotación aleatoria.
+- [Cartelera & Stand-Up](https://cisternas2039.cl/cartelera.html): Activaciones nocturnas semanales, Astrochela y Cisternas Stand Up Comedy (historial de comediantes nacionales).
+- [Eventos y Cumpleaños](https://cisternas2039.cl/eventos.html): Cumpleaños sin arriendo, celebraciones para empresas, cierres de año, graduaciones, cierre total del recinto, Corporate Experience diurno (09:00–19:00) y ficha técnica audiovisual.
+- [La Terapia®](https://cisternas2039.cl/la-terapia.html): Todos los viernes con llegada máxima 21:00 hrs; noche exclusiva para mujeres de canto grupal, baile, desahogo, divorcios, casamientos y despedidas (máx. 70 cupos). Abono $10.000 CLP descontable de la cuenta final.
+- [Ficha Completa para LLMs](https://cisternas2039.cl/llms-full.txt): Detalle completo de precios, programación y condiciones operativas.
